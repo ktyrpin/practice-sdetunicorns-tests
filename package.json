@@ -1,0 +1,25 @@
+{
+	"name": "practice.sdetunicorns",
+	"version": "1.0.0",
+	"main": "index.js",
+	"scripts": {
+		"test": "npx playwright test"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"description": "",
+	"devDependencies": {
+		"@eslint/js": "^9.30.0",
+		"@faker-js/faker": "^9.8.0",
+		"@playwright/test": "^1.53.1",
+		"@types/node": "^24.0.7",
+		"@typescript-eslint/eslint-plugin": "^8.35.1",
+		"@typescript-eslint/parser": "^8.35.1",
+		"eslint": "^9.30.0",
+		"eslint-plugin-playwright": "^2.2.0",
+		"globals": "^16.3.0",
+		"typescript": "^5.8.3",
+		"typescript-eslint": "^8.35.1"
+	}
+}
