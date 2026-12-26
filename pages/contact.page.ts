@@ -15,7 +15,7 @@ export class ContactPage {
 		this.emailInput = page.locator('.contact-email input');
 		this.phoneInput = page.locator('.contact-phone input');
 		this.messageTextArea = page.locator('.contact-message textarea');
-		this.submitButton = page.locator('button[type=submit]');
+		this.submitButton = page.getByRole('button', { name: 'Submit', exact: true });
 		this.successAlert = page.locator('div[role="alert"]');
 	}
 	async navigate() {
